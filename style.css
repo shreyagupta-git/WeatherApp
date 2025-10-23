@@ -1,0 +1,122 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========== BODY ========== */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* ========== APP CONTAINER ========== */
+.weather-app {
+  width: 350px;
+  padding: 25px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.weather-app:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* ========== SEARCH BOX ========== */
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  padding: 6px 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+  padding: 8px;
+}
+
+.search-box button {
+  border: none;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* ========== WEATHER MAIN INFO ========== */
+.weather-main {
+  margin: 10px 0;
+}
+
+.weather-main img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.temperature {
+  font-size: 58px;
+  font-weight: 600;
+}
+
+.city {
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* ========== WEATHER DETAILS ========== */
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 25px;
+}
+
+.detail-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+}
+
+.detail-box img {
+  width: 30px;
+  margin-bottom: 5px;
+}
+
+.detail-box strong {
+  font-size: 15px;
+  margin-top: 3px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  font-size: 12px;
+  margin-top: 20px;
+  opacity: 0.8;
+}
